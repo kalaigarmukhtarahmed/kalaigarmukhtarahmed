@@ -1,83 +1,81 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Kalaigar Mukhtar Ahmed, Computer Science and Engineering student: full-stack web apps, machine learning models, computer vision tools and data stories" width="100%">
-</p>
+<h1 align="center">Kalaigar Mukhtar Ahmed</h1><h3 align="center">Computer Science & Engineering Student · Python Backend Developer · AI/ML & LLM Application Developer</h3><p align="center">
+  <a href="https://kalaigarmukhtarahmed.github.io/" target="_blank" rel="noopener noreferrer"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kalaigarmukhtarahmed" target="_blank" rel="noopener noreferrer">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kalaigarmukhtarahmed/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:ahmadkmukhtar@gmail.com">Email</a>
+</p><p align="center">
+  I build practical software systems across backend engineering, machine learning, AI-powered applications, and connected devices.
+</p>About me
+I'm a Bachelor of Engineering student in Computer Science and Engineering, graduating in 2027. I enjoy turning real-world problems into useful software through Python, backend development, machine learning, and full-stack engineering.
+- Currently studying: B.E. in Computer Science and Engineering
+- Institution: Alva's Institute of Engineering and Technology, Moodbidri, Karnataka
+- University: Visvesvaraya Technological University (VTU)
+- Academic period: 2023–2027
+- Location: Karnataka, India
+- Interests: Backend systems, AI/ML, LLM applications, explainable AI, IoT, and software quality
+Featured projects
+1. FleetSync — Logistics Management Platform
+A role-based logistics platform for shipment tracking, dispatcher operations, driver workflows, delivery status updates, and public package tracking.
 
-<p align="center">
-  <a href="https://kalaigarmukhtarahmed.github.io"><img src="https://img.shields.io/badge/Open%20the%20interactive%20portfolio-5cc8ff?style=for-the-badge&logo=githubpages&logoColor=04101f" alt="Open the interactive portfolio"></a>
-</p>
+Tech: React, Vite, Flask, MySQL, SQLAlchemy, REST APIs.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Full--stack-0d1930?style=flat-square&logo=react&logoColor=5cc8ff" alt="Full-stack">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-0d1930?style=flat-square&logo=scikitlearn&logoColor=5cc8ff" alt="AI and ML">
-  <img src="https://img.shields.io/badge/Computer%20Vision-0d1930?style=flat-square&logo=opencv&logoColor=5cc8ff" alt="Computer vision">
-  <img src="https://img.shields.io/badge/Data%20Analysis-0d1930?style=flat-square&logo=pandas&logoColor=5cc8ff" alt="Data analysis">
-</p>
+View source code
+2. CRPF AI-Based Predictive Personnel Stress & Welfare Monitoring System
+An AI-enabled personnel wellness and welfare monitoring platform developed for SIH Problem Statement 26186. The project combines a web application, backend services, machine-learning models, explainability, and a retrieval-augmented assistant.
 
-## 👋 About me
+Tech: React, Vite, Redux Toolkit, Flask, MySQL, SQLAlchemy, XGBoost, scikit-learn, SHAP, ChromaDB, Sentence Transformers, Ollama.
 
-I'm a **Computer Science and Engineering student** who likes turning a question into a working system: a React and Flask platform with role-based access, a model that answers a farming question, a camera that names colours, or a notebook that tests a hypothesis.
+View source code
+3. CodeEval AI
+An automated software-quality evaluation platform designed to inspect repositories and assess areas such as architecture, security, maintainability, performance, testing, and correctness.
 
----
+Tech: Python, FastAPI, React, Vite, Tailwind CSS, Recharts, PyTest, Ruff, and Bandit.
 
-## 🚚 Flagship: [FleetSync](https://github.com/kalaigarmukhtarahmed/Fleetsync)
+View source code
+4. Real-Time Color Detection using Python
+A computer-vision application that detects multiple colours from a webcam stream using HSV colour-space processing, masks, thresholding, and contour detection.
 
-A logistics platform with three views over one shipment database: **dispatchers** assign and monitor, **drivers** see only their own deliveries, and **anyone** can track a parcel by number. *(Documented from the repository's README, roadmap and test page.)*
+Tech: Python, OpenCV, NumPy.
 
-```mermaid
-flowchart LR
-    B["Browser<br/>React 19 + Vite"] -->|"REST /api/v1<br/>Bearer token"| F["Flask 3 API<br/>token_required + roles"]
-    F -->|"SQLAlchemy"| D[("MySQL<br/>users · shipments · delivery_logs")]
-```
+View source code
+5. AgroPredict ML
+A machine-learning-based smart agriculture project for crop-suitability prediction and recommendation.
 
-```mermaid
-stateDiagram-v2
-    [*] --> unassigned
-    unassigned --> assigned: dispatcher assigns
-    assigned --> unassigned: dispatcher unassigns
-    assigned --> out_for_delivery: driver starts transit
-    out_for_delivery --> delivered: driver + note
-    out_for_delivery --> failed: driver + note
-```
+View source code
+Additional engineering project work
+- AI-Powered Smart ICU Patient Monitoring: IoT-based patient monitoring prototype using ESP32, MAX30102, AD8232, and DS18B20 sensors, with a Flask backend and predictive-healthcare concepts.
+- ParaCare IoT – Smart Glasses for Eye-Blink Communication: Assistive-technology project exploring eye-blink-based communication and a web dashboard.
+Project links are included where a public repository has been verified. Add repository or demo links for the additional projects when they are ready to be shared publicly.
 
-Every status change writes a delivery-log entry, and the public tracker shows that same timeline.
+Technical skills
+Area	Technologies
+Programming	Python, C, Java, JavaScript, SQL
+Frontend	React, HTML, CSS, Vite, Tailwind CSS
+Backend	Flask, REST APIs, SQLAlchemy, JWT
+Databases	MySQL, ChromaDB
+AI / Machine Learning	Random Forest, XGBoost, Isolation Forest, SHAP, RAG, LLM applications, Sentence Transformers, Ollama
+Tools	Git, GitHub, VS Code, Postman, Arduino IDE, LaTeX
 
----
 
-## 🧩 Projects
-
-| Project | What it does | Stack | Evidence |
-|---|---|---|---|
-| [**FleetSync**](https://github.com/kalaigarmukhtarahmed/Fleetsync) | Role-based logistics platform | React · Flask · MySQL | Documented |
-| [**CodeEval-AI**](https://github.com/kalaigarmukhtarahmed/CodeEval-AI) | Scores the quality of an uploaded Python repository | FastAPI · React · Ruff · Bandit | Documented |
-| [**AgroPredict-ML**](https://github.com/kalaigarmukhtarahmed/AgroPredict-ML) | Checks if a crop suits the land and recommends another | Flask · scikit-learn | ✅ Source-verified |
-| [**Color-Detection-Project**](https://github.com/kalaigarmukhtarahmed/Color-Detection-Project) | Names colours in a live webcam feed | OpenCV · NumPy | ✅ Source-verified |
-| [**Hospital-Employee-Attrition-Analysis**](https://github.com/kalaigarmukhtarahmed/Hospital-Employee-Attrition-Analysis) | Statistical study of attrition in synthetic data | Pandas · SciPy · Seaborn | Documented |
-| [**mnc-it-employee-attrition-data-analysis**](https://github.com/kalaigarmukhtarahmed/mnc-it-employee-attrition-data-analysis) | Data-preparation walkthrough | Pandas · scikit-learn | Documented |
-| [**Swiggy-Sales-Analysis**](https://github.com/kalaigarmukhtarahmed/Swiggy-Sales-Analysis) | Cleaning and business questions on food-order sales | Pandas · Jupyter | Documented |
-| [**Java-program**](https://github.com/kalaigarmukhtarahmed/Java-program) | Interface and inheritance practice | Java | ✅ Source-verified |
-
-<sub>**Source-verified** means the code was read. **Documented** means the description comes from the repository's README or notes.</sub>
-
----
-
-## 🛠️ Tech stack
-
-![Python](https://img.shields.io/badge/Python-0d1930?style=for-the-badge&logo=python&logoColor=5cc8ff)
-![Java](https://img.shields.io/badge/Java-0d1930?style=for-the-badge&logo=openjdk&logoColor=5cc8ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1930?style=for-the-badge&logo=javascript&logoColor=5cc8ff)
-![React](https://img.shields.io/badge/React-0d1930?style=for-the-badge&logo=react&logoColor=5cc8ff)
-![Vite](https://img.shields.io/badge/Vite-0d1930?style=for-the-badge&logo=vite&logoColor=8f7bff)
-![Flask](https://img.shields.io/badge/Flask-0d1930?style=for-the-badge&logo=flask&logoColor=8f7bff)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1930?style=for-the-badge&logo=fastapi&logoColor=8f7bff)
-![MySQL](https://img.shields.io/badge/MySQL-0d1930?style=for-the-badge&logo=mysql&logoColor=8f7bff)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1930?style=for-the-badge&logo=scikitlearn&logoColor=5cc8ff)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1930?style=for-the-badge&logo=opencv&logoColor=5cc8ff)
-![Pandas](https://img.shields.io/badge/Pandas-0d1930?style=for-the-badge&logo=pandas&logoColor=8f7bff)
-![Jupyter](https://img.shields.io/badge/Jupyter-0d1930?style=for-the-badge&logo=jupyter&logoColor=8f7bff)
-
----
-
-<p align="center">
-  <a href="https://kalaigarmukhtarahmed.github.io"><b>🌐 Interactive portfolio</b></a> ·
-  <a href="https://github.com/kalaigarmukhtarahmed?tab=repositories"><b>📂 All repositories</b></a>
-</p>
+Education
+Bachelor of Engineering – Computer Science and Engineering
+Alva's Institute of Engineering and Technology, Moodbidri, Karnataka
+2023–2027 · Visvesvaraya Technological University (VTU)
+Selected learning & certifications
+- Machine Learning — University of Washington, Coursera
+- Interactive Computer Graphics — The University of Tokyo, Coursera
+- Introduction to Software Engineering — IBM, Coursera
+- Introduction to Web Development with HTML, CSS, JavaScript — IBM, Coursera
+- Computer Networks and Network Security — IBM, Coursera
+- Agile Project Management — Google, Coursera
+- Theory of Computation — NPTEL
+Let's connect
+I'm interested in internships, entry-level opportunities, technical collaborations, and projects involving backend development, AI/ML, and intelligent applications.
+- Portfolio: Open portfolio
+- GitHub: github.com/kalaigarmukhtarahmed
+- LinkedIn: linkedin.com/in/kalaigarmukhtarahmed
+- Email: ahmadkmukhtar@gmail.com
+<p align="center"><em>Learning continuously. Building thoughtfully. Engineering useful solutions.</em></p>
